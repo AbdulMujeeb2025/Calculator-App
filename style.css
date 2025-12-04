@@ -1,0 +1,76 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f0f0f0;  /* light grey background */
+  font-family: Arial, sans-serif;
+}
+
+.calculator {
+  background: #1e1e1e;  /* dark calculator background */
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.3);
+}
+
+#display {
+  width: 100%;
+  height: 60px;
+  margin-bottom: 15px;
+  text-align: right;
+  font-size: 2rem;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #333;       /* dark display */
+  color: #fff;            /* white text */
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 70px);
+  gap: 12px;
+}
+
+button {
+  padding: 18px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  background: #555;        /* default button color */
+  color: #fff;             /* button text color */
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #777;        /* hover effect */
+}
+
+button.operator {
+  background: #f57c00;     /* orange color for operators */
+  color: #fff;
+}
+
+button.operator:hover {
+  background: #ff9800;
+}
+
+button.equal {
+  background: #4caf50;     /* green for = */
+  color: #fff;
+}
+
+button.equal:hover {
+  background: #66bb6a;
+}
+
+button.clear {
+  background: #e53935;     /* red for C */
+  color: #fff;
+}
+
+button.clear:hover {
+  background: #ef5350;
+}
